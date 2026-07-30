@@ -1,0 +1,6 @@
+.build/
+.swiftpm/
+dist/
+GitHubUpload/
+.baoyu-skills/
+.DS_Store
